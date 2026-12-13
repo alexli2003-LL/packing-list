@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d4161">
+  <title>装箱清单xlsx · 装箱表格</title>
+  <style>
+    :root { color-scheme:light; --navy:#173e4a; --teal:#14657a; --bg:#f3f7fa; --muted:#71848d; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:#152832; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; }
+    .page { max-width:1180px; margin:0 auto; padding:18px 12px 40px; }
+    .hero { position:relative; overflow:hidden; padding:26px 22px; border-radius:24px; color:#fff; background:linear-gradient(145deg,#103d58,#155f72 68%,#1a7a78); box-shadow:0 18px 42px rgba(15,67,89,.2); }
+    .hero:after { content:""; position:absolute; width:260px; height:260px; border-radius:50%; background:rgba(255,255,255,.07); right:-90px; bottom:-150px; }
+    .eyebrow, .hero > * { position:relative; }
+    .eyebrow { color:#a6d7d9; font-size:12px; font-weight:700; letter-spacing:3px; }
+    h1 { margin:14px 0 8px; font-size:32px; line-height:1.2; word-break:break-all; }
+    .code { color:rgba(255,255,255,.72); font:600 13px ui-monospace,SFMono-Regular,Menlo,monospace; }
+    .meta { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:22px; padding-top:18px; border-top:1px solid rgba(255,255,255,.16); }
+    .label { color:rgba(255,255,255,.55); font-size:11px; }
+    .value { margin-top:5px; font-size:14px; font-weight:650; }
+    .title-row { display:flex; align-items:end; justify-content:space-between; margin:27px 4px 12px; }
+    .section-title { font-size:19px; font-weight:750; color:var(--navy); }
+    .count { color:var(--muted); font-size:12px; }
+    .table-shell { overflow:auto; max-height:72vh; background:#fff; border:1px solid #dce7ec; border-radius:18px; box-shadow:0 10px 30px rgba(28,66,87,.06); }
+    table { width:max-content; min-width:100%; border-collapse:separate; border-spacing:0; }
+    th,td { min-width:116px; max-width:280px; padding:12px 13px; border-right:1px solid #e6edf0; border-bottom:1px solid #e6edf0; text-align:left; vertical-align:top; font-size:13px; line-height:1.5; white-space:pre-wrap; word-break:break-word; }
+    th { position:sticky; top:0; z-index:2; color:#fff; background:var(--navy); font-size:12px; }
+    th.row-index, td.row-index { position:sticky; left:0; z-index:1; min-width:46px; width:46px; color:var(--muted); background:#f7f9fa; text-align:center; }
+    th.row-index { z-index:3; color:rgba(255,255,255,.7); background:var(--navy); }
+    tr:nth-child(even) td { background:#fbfcfd; }
+    tr:nth-child(even) td.row-index { background:#f0f4f6; }
+    tr:last-child td { border-bottom:0; }
+    th:last-child,td:last-child { border-right:0; }
+    .spec { margin-top:4px; color:var(--muted); font-size:12px; }
+    .note { margin-top:5px; color:#93a3aa; font-size:12px; }
+    .qty { color:var(--teal); font-size:16px; font-weight:750; }
+    .qty span { color:var(--muted); font-size:11px; font-weight:500; }
+    .foot { margin-top:22px; text-align:center; color:#91a2aa; font-size:12px; line-height:1.7; }
+    @media (max-width:600px) {
+      .page { padding:14px 10px 30px; }
+      .hero { padding:24px 19px; border-radius:21px; }
+      h1 { font-size:27px; }
+      .meta { grid-template-columns:1fr 1fr; }
+      .meta > div:last-child { grid-column:1 / -1; }
+      th,td { min-width:108px; padding:11px 10px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="eyebrow">PACKING TABLE · 云端清单</div>
+      <h1>装箱清单xlsx</h1>
+      <div class="code">ZX20261213-2421 · Sheet1</div>
+      <div class="meta"><div><div class="label">导入日期</div><div class="value">2026-12-13</div></div><div><div class="label">表格规模</div><div class="value">268 行 × 6 列</div></div><div><div class="label">更新时间</div><div class="value">2026-12-13 09:41</div></div></div>
+    </section>
+    <div class="title-row"><div class="section-title">表格内容</div><div class="count">左右滑动可查看全部列</div></div>
+<section class="table-shell">
+  <table>
+    <thead><tr><th class="row-index">#</th><th>圭鲁电厂发货清单
+Gweru Power Plant Shipping List</th><th>列2</th><th>列3</th><th>列4</th><th>列5</th><th>列6</th></tr></thead>
+    <tbody><tr><td class='row-index'>1</td><td>序号
+number</td><td>规格
+Specifications</td><td>名称
+name</td><td>重量（T)
+weight</td><td>数量
+quantity</td><td>备注
+Remarks</td></tr>
+<tr><td class='row-index'>2</td><td>1</td><td>1T*3m</td><td>手拉葫芦</td><td></td><td>10</td><td>台</td></tr>
+<tr><td class='row-index'>3</td><td>2</td><td>1T*6m</td><td>手拉葫芦</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>4</td><td>3</td><td>2T*6m</td><td>手拉葫芦</td><td></td><td>20</td><td>台</td></tr>
+<tr><td class='row-index'>5</td><td>4</td><td>2T*3m</td><td>手拉葫芦</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>6</td><td>5</td><td>3T*3m</td><td>手拉葫芦</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>7</td><td>6</td><td>3T*6m</td><td>手拉葫芦</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>8</td><td>7</td><td>5T*6m</td><td>手拉葫芦</td><td></td><td>3</td><td>台</td></tr>
+<tr><td class='row-index'>9</td><td>8</td><td>5T*3m</td><td>手拉葫芦</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>10</td><td>9</td><td>10t*6m</td><td>手拉葫芦</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>11</td><td>10</td><td>2T</td><td>手板葫芦</td><td></td><td>5</td><td>台</td></tr>
+<tr><td class='row-index'>12</td><td>11</td><td>3T</td><td>卷扬机</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>13</td><td>12</td><td>2T</td><td>单滑轮组</td><td></td><td>3</td><td>个</td></tr>
+<tr><td class='row-index'>14</td><td>13</td><td>5T</td><td>单滑轮组</td><td></td><td>6</td><td>个</td></tr>
+<tr><td class='row-index'>15</td><td>14</td><td>38*10米</td><td>钢丝绳</td><td></td><td>2</td><td>条</td></tr>
+<tr><td class='row-index'>16</td><td>15</td><td>5米</td><td>防坠器</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>17</td><td>16</td><td>20米</td><td>防坠器</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>18</td><td>17</td><td>10米</td><td>防坠器</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>19</td><td>18</td><td>2T</td><td>高强弓形卸扣</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>20</td><td>19</td><td>3T</td><td>高强弓形卸扣</td><td></td><td>30</td><td>个</td></tr>
+<tr><td class='row-index'>21</td><td>20</td><td>6.5T</td><td>高强弓形卸扣</td><td></td><td>30</td><td>个</td></tr>
+<tr><td class='row-index'>22</td><td>21</td><td>9T</td><td>高强弓形卸扣</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>23</td><td>22</td><td>12T</td><td>高强弓形卸扣</td><td></td><td>12</td><td>个</td></tr>
+<tr><td class='row-index'>24</td><td>23</td><td>25T</td><td>高强弓形卸扣</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>25</td><td>24</td><td>2T*2m</td><td>吊装带</td><td></td><td>10</td><td>条</td></tr>
+<tr><td class='row-index'>26</td><td>25</td><td>2T*3m</td><td>吊装带</td><td></td><td>3</td><td>条</td></tr>
+<tr><td class='row-index'>27</td><td>26</td><td>2T*1m</td><td>吊装带</td><td></td><td>4</td><td>条</td></tr>
+<tr><td class='row-index'>28</td><td>27</td><td>5T</td><td>螺旋千斤顶</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>29</td><td>28</td><td>16T</td><td>螺旋千斤顶</td><td></td><td>1</td><td>个</td></tr>
+<tr><td class='row-index'>30</td><td>29</td><td>20T</td><td>地牛/小坦克</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>31</td><td>30</td><td>3T</td><td>竖吊钢板夹具</td><td></td><td>4</td><td>个</td></tr>
+<tr><td class='row-index'>32</td><td>31</td><td></td><td>五点式安全带</td><td></td><td>22</td><td>条</td></tr>
+<tr><td class='row-index'>33</td><td>32</td><td>12P</td><td>大锤</td><td></td><td>3</td><td>把</td></tr>
+<tr><td class='row-index'>34</td><td>33</td><td>10p</td><td>大锤</td><td></td><td>3</td><td>把</td></tr>
+<tr><td class='row-index'>35</td><td>34</td><td></td><td>手锤</td><td></td><td>15</td><td>把</td></tr>
+<tr><td class='row-index'>36</td><td>35</td><td>L=350</td><td>活口扳手</td><td></td><td>4</td><td></td></tr>
+<tr><td class='row-index'>37</td><td>36</td><td>小的</td><td>重型管钳</td><td></td><td>2</td><td></td></tr>
+<tr><td class='row-index'>38</td><td>37</td><td>200*200mm，0.02mm/m</td><td>框式水平仪</td><td></td><td>2</td><td></td></tr>
+<tr><td class='row-index'>39</td><td>38</td><td>0-25</td><td>外径千分尺</td><td></td><td>2</td><td></td></tr>
+<tr><td class='row-index'>40</td><td>39</td><td>25-50</td><td>外径千分尺</td><td></td><td>1</td><td></td></tr>
+<tr><td class='row-index'>41</td><td>40</td><td>27，30，32，34，36，41</td><td>梅花扳手</td><td></td><td>20</td><td></td></tr>
+<tr><td class='row-index'>42</td><td>41</td><td>32 -76</td><td>管道坡口机</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>43</td><td>42</td><td></td><td>经纬仪</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>44</td><td>43</td><td></td><td>水准仪</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>45</td><td>44</td><td>50m，</td><td>钢卷尺</td><td></td><td>1</td><td>把</td></tr>
+<tr><td class='row-index'>46</td><td>45</td><td></td><td>手电钻</td><td></td><td>2</td><td>把</td></tr>
+<tr><td class='row-index'>47</td><td>46</td><td></td><td>电锤</td><td></td><td>1</td><td>把</td></tr>
+<tr><td class='row-index'>48</td><td>47</td><td></td><td>电镐</td><td></td><td>1</td><td>把</td></tr>
+<tr><td class='row-index'>49</td><td>48</td><td>CG1-30</td><td>钢板半自动火焰切割机</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>50</td><td>49</td><td>CG-11</td><td>管道磁爬切割机</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>51</td><td>50</td><td>电动扳手配头</td><td>电动扳手</td><td></td><td>2</td><td></td></tr>
+<tr><td class='row-index'>52</td><td>51</td><td></td><td>行灯变压器</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>53</td><td>52</td><td></td><td>空压机</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>54</td><td>53</td><td></td><td>直流风机</td><td></td><td>6</td><td>台</td></tr>
+<tr><td class='row-index'>55</td><td>54</td><td>400锯片</td><td>切割机</td><td></td><td>1</td><td>台</td></tr>
+<tr><td class='row-index'>56</td><td>55</td><td>120A</td><td>等离子切割机</td><td></td><td>4</td><td></td></tr>
+<tr><td class='row-index'>57</td><td>56</td><td>400型</td><td>直流焊机</td><td></td><td>6</td><td>台</td></tr>
+<tr><td class='row-index'>58</td><td>57</td><td>NBC-500 分体式</td><td>工业级二保焊机</td><td></td><td>10</td><td>台</td></tr>
+<tr><td class='row-index'>59</td><td>58</td><td></td><td>焊条烘干筒</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>60</td><td>59</td><td></td><td>移动电源线盘</td><td></td><td>6</td><td>个</td></tr>
+<tr><td class='row-index'>61</td><td>60</td><td>2000w</td><td>防水探照投光大灯</td><td></td><td>3</td><td>台</td></tr>
+<tr><td class='row-index'>62</td><td>61</td><td>户外防雨型 630A</td><td>一级配电箱</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>63</td><td>62</td><td>户外防雨型 250A</td><td>二级配电箱</td><td></td><td>3</td><td>台</td></tr>
+<tr><td class='row-index'>64</td><td>63</td><td>户外防雨型 150A</td><td>三级配电箱</td><td></td><td>7</td><td>台</td></tr>
+<tr><td class='row-index'>65</td><td>64</td><td>YJV 4*120+1*70 mm²</td><td>五相电缆</td><td></td><td>150</td><td>m</td></tr>
+<tr><td class='row-index'>66</td><td>65</td><td>YJV 4*70+1*35 mm²</td><td>五相电缆</td><td></td><td>100</td><td>m</td></tr>
+<tr><td class='row-index'>67</td><td>66</td><td>YJV 3*35+2*16 mm²</td><td>五相电缆</td><td></td><td>200</td><td>m</td></tr>
+<tr><td class='row-index'>68</td><td>67</td><td>YJV 3*35+1*16 mm²</td><td>四线电缆</td><td></td><td>80</td><td>m</td></tr>
+<tr><td class='row-index'>69</td><td>68</td><td>YJV 3*16+1*8 mm²</td><td>四线电缆</td><td></td><td>50</td><td>m</td></tr>
+<tr><td class='row-index'>70</td><td>69</td><td>12#</td><td>生命绳</td><td></td><td>900</td><td>米</td></tr>
+<tr><td class='row-index'>71</td><td>70</td><td></td><td>五点式安全带</td><td></td><td>75</td><td>个</td></tr>
+<tr><td class='row-index'>72</td><td>71</td><td></td><td>安全帽</td><td></td><td>160</td><td>个</td></tr>
+<tr><td class='row-index'>73</td><td>72</td><td>防尘</td><td>口罩</td><td></td><td>5</td><td>箱</td></tr>
+<tr><td class='row-index'>74</td><td>73</td><td>10#</td><td>铁丝</td><td></td><td>10</td><td>盘</td></tr>
+<tr><td class='row-index'>75</td><td>74</td><td>25</td><td>蛇皮管</td><td></td><td>2</td><td>盘</td></tr>
+<tr><td class='row-index'>76</td><td>75</td><td>宽</td><td>透明胶带</td><td></td><td>1</td><td>箱</td></tr>
+<tr><td class='row-index'>77</td><td>76</td><td></td><td>等离子割嘴</td><td></td><td>1000</td><td>个</td></tr>
+<tr><td class='row-index'>78</td><td>77</td><td></td><td>等离子保护套</td><td></td><td>200</td><td>个</td></tr>
+<tr><td class='row-index'>79</td><td>78</td><td></td><td>焊把线</td><td></td><td>1700</td><td>个</td></tr>
+<tr><td class='row-index'>80</td><td>79</td><td></td><td>焊把钳</td><td></td><td>186</td><td>个</td></tr>
+<tr><td class='row-index'>81</td><td>80</td><td>φ3.2mm</td><td>J422焊条</td><td></td><td>3000</td><td>公斤</td></tr>
+<tr><td class='row-index'>82</td><td>81</td><td>φ4.0mm</td><td>J422焊条</td><td></td><td>1000</td><td>公斤</td></tr>
+<tr><td class='row-index'>83</td><td>82</td><td>φ3.2mm</td><td>317R焊条</td><td></td><td>1500</td><td>公斤</td></tr>
+<tr><td class='row-index'>84</td><td>83</td><td>φ3.2mm</td><td>A307焊条</td><td></td><td>1000</td><td>公斤</td></tr>
+<tr><td class='row-index'>85</td><td>84</td><td>φ3.2mm</td><td>J507焊条</td><td></td><td>3000</td><td>公斤</td></tr>
+<tr><td class='row-index'>86</td><td>85</td><td>φ4.0mm</td><td>J507焊条</td><td></td><td>1000</td><td>公斤</td></tr>
+<tr><td class='row-index'>87</td><td>86</td><td>A302  φ3.2mm</td><td>不锈钢焊条</td><td></td><td>480</td><td>公斤</td></tr>
+<tr><td class='row-index'>88</td><td>87</td><td>A102  φ3.2mm</td><td>不锈钢焊条</td><td></td><td>100</td><td>公斤</td></tr>
+<tr><td class='row-index'>89</td><td>88</td><td>400型</td><td>直流焊机</td><td></td><td>3</td><td>台</td></tr>
+<tr><td class='row-index'>90</td><td>89</td><td>400型</td><td>高频直流焊机</td><td></td><td>4</td><td>台</td></tr>
+<tr><td class='row-index'>91</td><td>90</td><td></td><td>电焊机公母插头</td><td></td><td>200</td><td>个</td></tr>
+<tr><td class='row-index'>92</td><td>91</td><td>E71T-1 φ1.2mm</td><td>二保焊药芯焊丝</td><td></td><td>3500</td><td>公斤</td></tr>
+<tr><td class='row-index'>93</td><td>92</td><td>QQ-150A</td><td>氩弧焊焊枪土把</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>94</td><td>93</td><td>φ2.4mm 铈钨极</td><td>氩弧焊钨极</td><td></td><td>500</td><td>个</td></tr>
+<tr><td class='row-index'>95</td><td>94</td><td></td><td>焊工面罩</td><td></td><td>250</td><td>个</td></tr>
+<tr><td class='row-index'>96</td><td>95</td><td></td><td>白镜片</td><td></td><td>2500</td><td>个</td></tr>
+<tr><td class='row-index'>97</td><td>96</td><td></td><td>黑镜片</td><td></td><td>800</td><td>个</td></tr>
+<tr><td class='row-index'>98</td><td>97</td><td></td><td>氩弧焊高频焊枪</td><td></td><td>8</td><td>个</td></tr>
+<tr><td class='row-index'>99</td><td>98</td><td></td><td>氩弧焊高频焊枪远传遥控器带50米线</td><td></td><td>8</td><td>个</td></tr>
+<tr><td class='row-index'>100</td><td>99</td><td></td><td>氩弧焊压力表</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>101</td><td>100</td><td></td><td>氧气压力表</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>102</td><td>101</td><td>50m/卷</td><td>高压氧气带</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>103</td><td>102</td><td></td><td>割枪</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>104</td><td>103</td><td>与割枪配套</td><td>割嘴</td><td></td><td>800</td><td>个</td></tr>
+<tr><td class='row-index'>105</td><td>104</td><td>50m/卷</td><td>高压丙烷带</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>106</td><td>105</td><td></td><td>通针</td><td></td><td>30</td><td>个</td></tr>
+<tr><td class='row-index'>107</td><td>106</td><td></td><td>回火器</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>108</td><td>107</td><td></td><td>焊条保温桶</td><td></td><td>25</td><td>个</td></tr>
+<tr><td class='row-index'>109</td><td>108</td><td></td><td>移动电源线盘</td><td></td><td>14</td><td>个</td></tr>
+<tr><td class='row-index'>110</td><td>109</td><td>200W</td><td>防水探照投光LED灯</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>111</td><td>110</td><td>2000w</td><td>防水探照投光大灯</td><td></td><td>15</td><td>个</td></tr>
+<tr><td class='row-index'>112</td><td>111</td><td>1000W</td><td>照明大灯</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>113</td><td>112</td><td></td><td>帆布手套</td><td></td><td>3950</td><td>个</td></tr>
+<tr><td class='row-index'>114</td><td>113</td><td></td><td>焊工手套</td><td></td><td>400</td><td>个</td></tr>
+<tr><td class='row-index'>115</td><td>114</td><td></td><td>绝缘手套</td><td></td><td>5</td><td>个</td></tr>
+<tr><td class='row-index'>116</td><td>115</td><td></td><td>防护眼镜</td><td></td><td>200</td><td>个</td></tr>
+<tr><td class='row-index'>117</td><td>116</td><td></td><td>防护服</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>118</td><td>117</td><td></td><td>二保焊枪</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>119</td><td>118</td><td></td><td>二保焊机绝缘套</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>120</td><td>119</td><td></td><td>二保焊机保护套</td><td></td><td>60</td><td>个</td></tr>
+<tr><td class='row-index'>121</td><td>120</td><td></td><td>二保焊弯管</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>122</td><td>121</td><td></td><td>二氧化碳表</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>123</td><td>122</td><td></td><td>二保焊机送丝管</td><td></td><td>15</td><td>个</td></tr>
+<tr><td class='row-index'>124</td><td>123</td><td></td><td>二保焊机接线柱</td><td></td><td>30</td><td>个</td></tr>
+<tr><td class='row-index'>125</td><td>124</td><td></td><td>等离子电极+喷嘴</td><td></td><td>1000</td><td>个</td></tr>
+<tr><td class='row-index'>126</td><td>125</td><td></td><td>等离子瓷嘴</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>127</td><td>126</td><td></td><td>等离子割枪头</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>128</td><td>127</td><td></td><td>等离子割枪全套</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>129</td><td>128</td><td>红，黄，蓝，黑</td><td>绝缘胶布</td><td></td><td>600</td><td>个</td></tr>
+<tr><td class='row-index'>130</td><td>129</td><td></td><td>半自动切割机咀子</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>131</td><td>130</td><td>10T</td><td>卷扬机</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>132</td><td>131</td><td>10T</td><td>单滑轮组</td><td></td><td>10</td><td>个</td></tr>
+<tr><td class='row-index'>133</td><td>132</td><td>50T</td><td>四滑轮组</td><td></td><td>4</td><td>个</td></tr>
+<tr><td class='row-index'>134</td><td>133</td><td></td><td>水壶</td><td></td><td>20</td><td>个</td></tr>
+<tr><td class='row-index'>135</td><td>134</td><td></td><td>菜刀</td><td></td><td>3</td><td>个</td></tr>
+<tr><td class='row-index'>136</td><td>135</td><td></td><td>不锈钢盘</td><td></td><td>150</td><td>个</td></tr>
+<tr><td class='row-index'>137</td><td>136</td><td></td><td>切割机400</td><td></td><td>1</td><td>个</td></tr>
+<tr><td class='row-index'>138</td><td>137</td><td></td><td>床垫</td><td></td><td>100</td><td>个</td></tr>
+<tr><td class='row-index'>139</td><td>138</td><td></td><td>被褥、枕头</td><td></td><td>100</td><td>个</td></tr>
+<tr><td class='row-index'>140</td><td>139</td><td></td><td>床单、被罩</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>141</td><td>140</td><td></td><td>打压泵</td><td></td><td>50</td><td>个</td></tr>
+<tr><td class='row-index'>142</td><td>141</td><td></td><td>防火毯</td><td></td><td>1</td><td>个</td></tr>
+<tr><td class='row-index'>143</td><td>142</td><td></td><td>液压搬运车</td><td></td><td>2</td><td>台</td></tr>
+<tr><td class='row-index'>144</td><td>143</td><td></td><td>重型管钳48</td><td></td><td>2</td><td>个</td></tr>
+<tr><td class='row-index'>145</td><td>144</td><td></td><td>重型管钳350</td><td></td><td></td><td>个</td></tr>
+<tr><td class='row-index'>146</td><td></td><td>DFSU6300971</td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>147</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>148</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>149</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>150</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>151</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>152</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>153</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>154</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>155</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>156</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>157</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>158</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>159</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>160</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>161</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>162</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>163</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>164</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>165</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>166</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>167</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>168</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>169</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>170</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>171</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>172</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>173</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>174</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>175</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>176</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>177</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>178</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>179</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>180</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>181</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>182</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>183</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>184</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>185</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>186</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>187</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>188</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>189</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>190</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>191</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>192</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>193</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>194</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>195</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>196</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>197</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>198</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>199</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>200</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>201</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>202</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>203</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>204</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>205</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>206</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>207</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>208</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>209</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>210</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>211</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>212</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>213</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>214</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>215</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>216</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>217</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>218</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>219</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>220</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>221</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>222</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>223</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>224</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>225</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>226</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>227</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>228</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>229</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>230</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>231</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>232</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>233</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>234</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>235</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>236</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>237</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>238</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>239</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>240</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>241</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>242</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>243</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>244</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>245</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>246</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>247</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>248</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>249</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>250</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>251</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>252</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>253</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>254</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>255</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>256</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>257</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>258</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>259</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>260</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>261</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>262</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>263</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>264</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>265</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>266</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>267</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td class='row-index'>268</td><td></td><td></td><td></td><td></td><td></td><td></td></tr></tbody>
+  </table>
+</section>
+    <div class="foot">此页面由云端静态托管，Mac 关机后依然可以查看。<br>清单更新后刷新本页即可看到最新内容。</div>
+  </main>
+</body>
+</html>
